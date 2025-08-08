@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Austin Hostels — Welcome</title>
+  <meta name="description" content="Affordable hostels in Austin, TX — book beds, meet travelers, explore Austin.">
+  <style>
+    /* Simple responsive styles */
+    :root{--accent:#ff6b6b;--dark:#0f1724;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#0b1220}
+    a{color:var(--accent); text-decoration:none}
+    header{background:#fff; border-bottom:1px solid #eee}
+    .container{max-width:1100px; margin:0 auto; padding:1rem}
+    .nav{display:flex; align-items:center; justify-content:space-between}
+    .logo{font-weight:700; letter-spacing:.4px}
+    .nav-links{display:flex; gap:1rem; align-items:center}
+
+    /* Hero */
+    .hero{display:grid; grid-template-columns:1fr; gap:1.5rem; align-items:center; padding:3rem 0}
+    .hero-inner{display:flex; flex-direction:column; gap:.75rem}
+    .eyebrow{color:var(--muted); font-size:.9rem}
+    h1{font-size:2rem; margin:0}
+    p.lead{color:var(--muted); margin:0; max-width:60ch}
+    .cta{margin-top:1rem}
+    .btn{display:inline-block;padding:.6rem 1rem;border-radius:8px;background:var(--accent);color:#fff;font-weight:600}
+
+    /* Cards */
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem}
+    .card{background:#fff;border:1px solid #eee;padding:1rem;border-radius:12px}
+
+    /* Booking form */
+    form{display:grid; gap:.6rem}
+    input, select, button{padding:.6rem;border-radius:8px;border:1px solid #ddd}
+    button{background:var(--dark); color:#fff; border:none}
+
+    /* Footer */
+    footer{border-top:1px solid #eee; padding:1.5rem 0; margin-top:2rem; color:var(--muted)}
+
+    /* Responsive */
+    @media(min-width:900px){
+      .hero{grid-template-columns:1fr 420px}
+      h1{font-size:2.5rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">AustinHostels</div>
+      <nav class="nav-links">
+        <a href="#hostels">Hostels</a>
+        <a href="#features">Why Stay</a>
+        <a href="#contact">Contact</a>
+        <a href="#book" class="btn">Book a Bed</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">Affordable stays in the heart of Austin</div>
+        <h1>Welcome to AustinHostels — your friendly, budget stay in Austin, TX</h1>
+        <p class="lead">Clean dorms and private rooms, free Wi‑Fi, plus tips and meetups for exploring Austin’s live music, food trucks, and local culture. From first‑time visitors to long‑term wanderers — we’ve got a bed for you.</p>
+        <div class="cta">
+          <a href="#book" class="btn">Check availability</a>
+          <a href="#hostels" style="margin-left:1rem; color:var(--dark)">View hostels</a>
+        </div>
+
+        <div style="margin-top:1.2rem" class="grid">
+          <div class="card">
+            <strong>Central locations</strong>
+            <p style="color:var(--muted); margin:.4rem 0 0">Stay near downtown, 6th Street, and the University of Texas.</p>
+          </div>
+          <div class="card">
+            <strong>Community events</strong>
+            <p style="color:var(--muted); margin:.4rem 0 0">Free walking tours, nightly socials, and music nights.</p>
+          </div>
+          <div class="card">
+            <strong>Safe & clean</strong>
+            <p style="color:var(--muted); margin:.4rem 0 0">Daily housekeeping, lockers, and 24/7 reception.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card" aria-labelledby="book-heading">
+        <h3 id="book-heading">Book a bed</h3>
+        <form id="booking-form">
+          <label>
+            Check in
+            <input type="date" name="checkin" required>
+          </label>
+          <label>
+            Nights
+            <select name="nights">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4+</option>
+            </select>
+          </label>
+          <label>
+            Room type
+            <select name="room">
+              <option>Female dorm (6)</option>
+              <option>Mixed dorm (8)</option>
+              <option>Private room</option>
+            </select>
+          </label>
+          <button type="submit">Check availability</button>
+        </form>
+        <p style="font-size:.85rem; color:var(--muted); margin-top:.6rem">This form is a demo. Connect it to your booking provider or API.</p>
+      </aside>
+    </section>
+
+    <section id="hostels" style="margin-top:1.6rem">
+      <h2>Our locations</h2>
+      <div class="grid" style="margin-top:.8rem">
+        <article class="card">
+          <h4>Downtown Hostel</h4>
+          <p style="color:var(--muted); margin:.4rem 0 0">Short walk to live music and nightlife.</p>
+        </article>
+        <article class="card">
+          <h4>UT Campus Hostel</h4>
+          <p style="color:var(--muted); margin:.4rem 0 0">Close to campus and student-friendly prices.</p>
+        </article>
+        <article class="card">
+          <h4>East Side Hostel</h4>
+          <p style="color:var(--muted); margin:.4rem 0 0">Trendy neighborhood with food trucks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" style="margin-top:1.6rem">
+      <h2>Why travelers pick us</h2>
+      <ul style="color:var(--muted); margin-top:.6rem">
+        <li>Free local tips and neighborhood guides</li>
+        <li>Secure storage and lounge spaces</li>
+        <li>Flexible check-in and late-night reception</li>
+      </ul>
+    </section>
+
+    <section id="contact" style="margin-top:1.6rem">
+      <h2>Contact</h2>
+      <p style="color:var(--muted)">Email: <a href="mailto:info@austinhostels.com">info@austinhostels.com</a> — Phone: (512) 555‑0123</p>
+      <div class="card" style="margin-top:.8rem">
+        <strong>Get in touch</strong>
+        <form style="margin-top:.6rem">
+          <input type="text" placeholder="Your name">
+          <input type="email" placeholder="Your email" style="margin-top:.5rem">
+          <textarea placeholder="Message" rows="4" style="margin-top:.5rem; padding:.6rem; border-radius:8px; border:1px solid #ddd"></textarea>
+          <button type="button" style="margin-top:.5rem">Send message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap">
+      <div style="font-weight:600">AustinHostels</div>
+      <div style="color:var(--muted)">© <span id="year"></span> AustinHostels — All rights reserved</div>
+    </div>
+  </footer>
+
+  <script>
+    // Small JS: current year + demo submit handler
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('booking-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('This is a demo booking form. Integrate with your booking system to proceed.');
+    });
+  </script
+  
+  <!-- Domain for sale overlay -->
+<div id="domainSaleOverlay" style="
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+">
+  <div style="
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+    font-family: Arial, sans-serif;
+  ">
+    <h2 style="margin-top:0; color:#b00020;">Domain For Sale</h2>
+    <p style="font-size: 1.1rem; margin: 1rem 0;">
+      This domain is for sale!<br>
+      Contact: <a href="mailto:soufiyan.elfadili@gmail.com">soufiyan.elfadili@gmail.com</a><br>
+      or buy it from <a href="https://www.atom.com/name/AustinHostel" target="_blank" rel="noopener">Atom</a>.
+    </p>
+    <button id="closeOverlayBtn" style="
+      margin-top: 1rem;
+      padding: 0.6rem 1.2rem;
+      background: #b00020;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    ">Close</button>
+  </div>
+</div>
+
+<script>
+  document.getElementById('closeOverlayBtn').addEventListener('click', function() {
+    document.getElementById('domainSaleOverlay').style.display = 'none';
+  });
+</script>
+
+</body>
+</html>
